@@ -2,7 +2,7 @@
 
 # M.EGER
 
-### `Matheus Henrique Eger`
+### `Matheus Eger`
 **Infrastructure & DevOps Engineer**
 
 [![LinkedIn](https://img.shields.io/static/v1?label=&message=LinkedIn&color=1B2528&style=flat-square&logo=linkedin&logoColor=4FB894)](https://www.linkedin.com/in/matheus-eger/)
